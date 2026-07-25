@@ -4,6 +4,9 @@ An experimental project inspired by **Apple TV's F1® The Movie: Haptic Trailer*
 
 > Code last updated: July 27, 2025
 
+## Demo
+- [F1® The Movie: Haptic Trailer](https://f1-haptic-trailer.pages.dev/) (Android only)
+
 ## Aim
 To provide an interface to create haptic effects and sync them with video playback.
 
@@ -48,4 +51,3 @@ VideoHaptics(video, 'haptics.json');
 ## License & Copyrights
 - MIT License
 - Any trailer videos used in this project are for educational purposes only and not intended for commercial use. All media assets belong to their respective owners.
-
