@@ -1,4 +1,4 @@
-async function VideoHaptics(videoElement, MapURL) {
+async function HapticVideo(videoElement, MapURL) {
     if ((videoElement && MapURL) && videoElement.tagName === "VIDEO") {
         try {
             const response = await fetch(MapURL);
